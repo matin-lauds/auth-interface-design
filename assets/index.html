@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Authentication interface preview</title>
+<link rel="stylesheet" href="auth.css">
+<script defer src="preview.js"></script>
+</head>
+<body>
+<header class="top"><span class="brand"><span aria-hidden="true" class="mark">◈</span> Example App</span><span class="demo">Offline design preview</span></header>
+<main class="stage">
+<section class="editorial" aria-labelledby="intro">
+<p class="eyebrow">WELCOME</p><h1 id="intro">A quieter way to get started.</h1>
+<p>One clear step at a time.</p>
+<div class="illustration" aria-hidden="true">
+<div class="preview-card"><div class="preview-dot"></div><div class="preview-line"></div><div class="preview-line short"></div><div class="preview-grid"><span></span><span></span><span></span></div></div>
+</div>
+</section>
+<section class="card" aria-labelledby="step-title">
+<p class="eyebrow">ACCOUNT ACCESS</p>
+<h2 id="step-title" tabindex="-1">Sign in</h2><p id="step-help">Enter an example email to preview the next screen.</p>
+<form id="form">
+<div id="fields"></div>
+<p id="error" class="error" role="alert" hidden></p>
+<button id="primary" class="primary" type="submit">Continue</button>
+</form>
+<div id="alternate" class="alternate"></div>
+<p id="status" role="status" aria-live="polite" class="status"></p>
+</section>
+</main>
+<footer>Prototype only. Do not enter real credentials. No data is sent or stored.</footer>
+<dialog id="panel" aria-labelledby="panel-title">
+<h2 id="panel-title">Example dialog</h2>
+<p id="panel-copy"></p>
+<form method="dialog"><button class="primary" autofocus>Close</button></form>
+</dialog>
+</body>
+</html>
