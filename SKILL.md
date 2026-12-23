@@ -1,6 +1,6 @@
 ---
 name: auth-interface-design
-description: Design, implement, and review polished responsive authentication interfaces: sign-in, registration, password recovery, email verification, authenticator codes, passkeys, security step-up, and provider sign-in. Use when adding a branded auth screen, improving glass-like surfaces, progressive disclosure, accessible dialogs, loading and error states, or mobile authentication without replacing an existing identity backend.
+description: "Design, implement, and review polished responsive authentication interfaces: sign-in, registration, password recovery, email verification, authenticator codes, passkeys, security step-up, and provider sign-in. Use when adding a branded auth screen, improving glass-like surfaces, progressive disclosure, accessible dialogs, loading and error states, or mobile authentication without replacing an existing identity backend."
 license: MIT
 ---
 
