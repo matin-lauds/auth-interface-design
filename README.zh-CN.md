@@ -1,8 +1,8 @@
 # 身份验证界面设计
 
-**[English](README.md) · [简体中文](README.zh-CN.md)**
+简体中文 · [English](README.en.md)
 
-一套可复用的 Agent Skill，用于设计现代、响应式的身份验证流程，同时保留各应用现有的品牌与安全机制。提供设计指令、实用状态表、无障碍检查以及可离线运行的 HTML/CSS/JavaScript 界面示例，不进行真实身份验证。
+面向现代网站的响应式认证界面设计，覆盖登录、注册、身份验证和账户恢复。提供布局规范、交互状态、无障碍检查及离线 HTML/CSS/JavaScript 示例；只负责界面和流程参考，不执行真实认证。
 
 ## 功能
 
@@ -35,7 +35,7 @@
 - `references/integration.md`：宿主适配接口及安全边界。
 - `references/review-checklist.md`：浏览器、交互及集成验证。
 - `assets/`：独立离线示例（HTML、CSS、JS）。
-- `README.md`：对应英文说明。
+- `README.en.md`：对应英文说明。
 
 ## 验证
 

@@ -1,46 +1,46 @@
-# Auth Interface Design
+# 身份验证界面设计
 
-**[English](README.md) · [简体中文](README.zh-CN.md)**
+简体中文 · [English](README.en.md)
 
-A reusable Agent Skill for designing modern, responsive authentication journeys while preserving each application's existing identity and security model. It provides design instructions, practical state maps, accessibility checks, and a working offline HTML/CSS/JavaScript interface preview. It does not authenticate anyone.
+面向现代网站的响应式认证界面设计，覆盖登录、注册、身份验证和账户恢复。提供布局规范、交互状态、无障碍检查及离线 HTML/CSS/JavaScript 示例；只负责界面和流程参考，不执行真实认证。
 
-## Features
+## 功能
 
-- Desktop split composition and mobile-first adaptation, consistent card geometry, accessible glass-like surfaces with solid fallback, responsive spacing and subtle transitions.
-- Staged email/password login and registration, email verification, password recovery, authenticator codes, passkeys, approved external sign-in, consent, and sensitive-operation verification.
-- Persistent labels, keyboard navigation, native dialogs, clear errors and loading states, paste/autofill-friendly codes, reduced motion, transparency fallback, zoom, and narrow-screen guidance.
-- Integration boundaries for the host's existing identity SDK/API, rather than a second or replacement authentication system.
+- 桌面双栏布局及移动端适配、一致的卡片与表单尺寸、可回退为实色的通透材质、响应式间距及克制的动效。
+- 分步邮箱密码登录、注册、邮件验证、密码找回、动态验证器、通行密钥、受支持的第三方登录、协议确认与敏感操作二次验证。
+- 持久可见的标签、键盘导航、原生弹窗、明确的错误和加载状态、支持粘贴及自动填充的验证码、减少动效、透明度回退、缩放及窄屏设计指导。
+- 给宿主现有身份验证 SDK/API 提供集成契约，不创建第二套或取代现有身份验证系统。
 
-## Install and use
+## 安装与使用
 
-Clone https://github.com/auraliushale-rgb/auth-interface-design or download the ZIP from GitHub. Put the repository contents in a folder named `auth-interface-design` under your agent's supported skills directory, so the agent reads `auth-interface-design/SKILL.md`. Some platforms instead support importing that folder directly. Follow your own platform's installation guidance.
+克隆 https://github.com/auraliushale-rgb/auth-interface-design 或下载 GitHub ZIP。将仓库内容放到 Agent 支持的技能目录下名为 `auth-interface-design` 的文件夹，使 Agent 能读取 `auth-interface-design/SKILL.md`。部分平台支持直接导入此文件夹，请遵循对应平台的安装说明。
 
-Ask your agent, for example:
+例如向 Agent 提出：
 
-> Use auth-interface-design to improve our sign-in, registration and verification screens. Inspect existing design tokens, identity-provider capabilities and session contract. Keep the brand and backend unchanged, add responsive layouts and accessible loading/error states, then verify the real supported flows.
+> 使用 auth-interface-design 改进我们的登录、注册和验证界面。先检查现有设计变量、身份提供商能力与会话接口。保持品牌和后端不变，增加响应式布局及无障碍加载、错误状态，再验证真实支持的认证流程。
 
-Read `SKILL.md` for the workflow; the references are opened as needed.
+从 `SKILL.md` 开始，按需阅读参考资料。
 
-## Preview
+## 界面预览
 
-Open `assets/index.html` in a modern browser. No build step, server, dependencies or network access are needed. The fictional preview demonstrates a progressive form, provider/verification choices, a native dialog, password visibility and error feedback. Type fictional sample values only. It sends no requests, saves nothing and cannot produce an authenticated session. The visual "completion" is not actual login. Never publish this preview as a working authentication page.
+用现代浏览器打开 `assets/index.html`。无需构建、服务器、依赖或网络。虚构界面演示分步表单、身份验证方式选择、原生弹窗、密码显示及错误反馈。请仅输入虚构测试内容。示例不发送请求、不保存内容、不能生成登录会话；画面中的“完成”不代表真实认证。不得将该示例直接作为正常登录页面上线。
 
-The CSS is a light-theme example, not a mandate: replace tokens, labels, provider marks, policies and art with the host's own; support dark theme only when the host already does. Use the host's real SDK and security controls for every actual action.
+示例 CSS 使用浅色主题，只是参考而非强制规范：颜色变量、标签、第三方标志、政策及插图应替换为宿主自己的资源；仅在宿主已有深色主题时支持深色主题。所有真实操作须使用宿主的身份验证 SDK 与安全机制。
 
-## Files
+## 文件结构
 
-- `SKILL.md` — instructions and resource map.
-- `references/visual-system.md` — layout, surfaces, tokens, motion.
-- `references/flow-patterns.md` — states, transitions, and example wording.
-- `references/integration.md` — host adapter contracts and security boundaries.
-- `references/review-checklist.md` — browser, interaction and integration verification.
-- `assets/` — standalone offline example (HTML, CSS, JS).
-- `README.zh-CN.md` — equivalent Simplified Chinese guide.
+- `SKILL.md`：技能指令与资源索引。
+- `references/visual-system.md`：布局、材质、设计变量及动效。
+- `references/flow-patterns.md`：状态、转换及示例文案。
+- `references/integration.md`：宿主适配接口及安全边界。
+- `references/review-checklist.md`：浏览器、交互及集成验证。
+- `assets/`：独立离线示例（HTML、CSS、JS）。
+- `README.en.md`：对应英文说明。
 
-## Validation
+## 验证
 
-Check the JavaScript syntax with `node --check assets/preview.js` if Node.js is installed. Open the preview at desktop and mobile widths, keyboard navigate, test password mismatch, dialog dismissal, alternate methods and reduced motion. Test server callbacks, authorization and MFA in the consuming application's own integration suite. This skill does not certify accessibility, security or legal compliance.
+安装 Node.js 后，可运行 `node --check assets/preview.js` 检查 JavaScript 语法。使用桌面和移动尺寸打开示例，以键盘导航，测试密码不匹配、关闭弹窗、切换验证方式及减少动效。服务器回调、授权和多因素验证须在使用该技能的应用自己的集成测试中验证。本技能不提供无障碍、安全或法律合规认证。
 
-## License
+## 许可证
 
-MIT. Copyright © 2026 auraliushale-rgb. See [LICENSE](LICENSE).
+MIT。版权所有 © 2026 auraliushale-rgb。详见 [LICENSE](LICENSE)。
